@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/UpGi6xu.png)
 
-This is a example of the default value Your accuracy is ACCURACYPERCENT%. ( SHOTSHIT / SHOTSFIRED )
+This is a example of the default value
+Your accuracy is ACCURACYPERCENT%. ( SHOTSHIT / SHOTSFIRED )
 
 If you're going to write your own customized message ACCURACYPERCENT is the accuracy percent aka the 50 in the screenshot.
 
